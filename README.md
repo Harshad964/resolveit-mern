@@ -118,13 +118,19 @@ Verified on Windows with local MongoDB Community 8.3.2. All six API tests and th
 
 The API suite uses an in-memory store to exercise the Express routes. The MongoDB integration suite uses a temporary database and removes it after the test. Use a development MongoDB instance for both seeding and integration tests. See the [browser walkthrough](docs/TESTING.md) for manual checks.
 
-## Demonstration
+## Screenshots
 
-This short API demo uses verified Express responses from a temporary local MongoDB database. It shows a real ticket being created, updated, retrieved after reconnecting to MongoDB, and deleted.
+### ResolveIT dashboard
 
-![ResolveIT API demonstration showing database health, ticket creation, status update, persistence, and deletion](docs/resolveit-api-demo.gif)
+The support desk dashboard shows ticket totals by status and the filters for the ticket queue.
 
-To try the same workflow in the dashboard, click **New ticket**, enter a fictional issue, then click its title in the queue. Change its status to **In Progress**, refresh to confirm it was saved, and delete the demo ticket when finished.
+![ResolveIT support ticket dashboard with six tickets and the ticket queue filters](docs/resolveit-dashboard.png)
+
+### MongoDB Atlas cluster
+
+The Atlas console shows the ResolveIT cluster. The tests described above used local MongoDB Community.
+
+![MongoDB Atlas console showing the ResolveIT cluster](docs/resolveit-mongodb-atlas.png)
 
 ## AI development experience
 

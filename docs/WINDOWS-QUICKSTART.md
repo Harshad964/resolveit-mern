@@ -21,4 +21,4 @@
 
 ## Verify the setup
 
-In a separate terminal, run `npm test`, `npm run test:db`, and `npm run build`. The [API demo](resolveit-api-demo.gif) shows the ticket workflow, and the [manual test checklist](TESTING.md) covers the dashboard.
+In a separate terminal, run `npm test`, `npm run test:db`, and `npm run build`. See the [project screenshots](../README.md#screenshots) and the [manual test checklist](TESTING.md).
